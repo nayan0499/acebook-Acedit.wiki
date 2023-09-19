@@ -4,6 +4,7 @@ For instance, in the context of our project, we are using Devise to facilitate u
 
 ## Installation + Set up 
 Prerequisite: assuming you have a Ruby on Rails application.
+
 1. Add this to the GemFile 
 
     `gem 'devise'`
