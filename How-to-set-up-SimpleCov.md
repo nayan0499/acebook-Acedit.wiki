@@ -52,7 +52,11 @@ Steps to set up in your environment:
     ```ruby
     open coverage/index.html
     ```
-    
+
+    It should look similar to this:
+
+![Screenshot 2023-09-19 at 15 32 57](https://github.com/nayan0499/acebook-Acedit/assets/44980662/27fec035-357d-4095-8802-48f9e43f98c6)
+
 7. Add the following to your `.gitignore` file to ensure that coverage results are not tracked by Git. 
 
     Run this in terminal:
