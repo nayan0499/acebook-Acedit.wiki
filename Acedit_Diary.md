@@ -1,7 +1,10 @@
+### DAY 1:
+The ....
 
 
 
-### # DAY 2:
+
+### DAY 2:
 we had already agreed on story points for the tickets so we assigned tickets to each team member. The majority of the tickets we assigned were spikes so we can learn more about the project scope and tools, and outline future tickets. 
 
 We then looked through the code together and looked at the functionality of the server locally to ensure we are on the same page about the existing code. We talked further about how we want to arrange our sprints and check-ins. We agreed on morning stand-ups with afternoon check-ins where completed spike information can be communicated to the whole team and blockers can be noted. We then separated to begin our spikes.
