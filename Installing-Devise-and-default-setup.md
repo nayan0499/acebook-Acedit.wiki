@@ -63,19 +63,3 @@ Prerequisite: assuming you have a Ruby on Rails application.
 
             flash[:alert] = "Invalid email or password."
       </details>
-
-## Creating Login and signup page 
-
-1. Create User model 
-   `rails generate devise User`
-
-   It will
-
-      + create app/models/user.rb
-      + create db/migrate/2023xxxxxxxxx_devise_create_users.rb
-      + insert devise_for :users into config/routes.rb
-  
-      <details>
-      <summary>Difference between model User and devise User</summary> 
-      In a typical Ruby on Rails application, a "Model User" and a "Devise User" both represent users of the application, but they differ in their implementation and purpose. A "Model User" usually refers to a user model that you define and create manually within your Rails application. You design its attributes and define its behavior, often from scratch, to suit the specific needs of your application. On the other hand, a "Devise User" refers to a user model generated and managed by the Devise gem, a widely-used authentication solution for Rails. Devise automates much of the user management process, providing authentication-related features such as user registration, sign-in, password reset, and session management, which can be customized and extended to fit your application's requirements. The main difference lies in the development approach: "Model User" is a user model you build yourself, while "Devise User" is a user model generated and managed by the Devise gem, saving development time and effort for common authentication tasks.
-      </details>
