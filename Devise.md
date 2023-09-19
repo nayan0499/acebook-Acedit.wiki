@@ -68,3 +68,14 @@ Prerequisite: assuming you have a Ruby on Rails application.
             flash[:alert] = "Invalid email or password."
       </details>
 
+## How others can use once Devise has been installed and set up
+1. Run bundle
+
+    ` bundle install`
+
+2. Database Setup:
+
+    Team members will need to run database migrations to create the necessary database tables for Devise. They can do this by running:
+
+
+    `rails db:migrate`
