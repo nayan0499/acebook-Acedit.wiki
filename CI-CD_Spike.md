@@ -57,6 +57,6 @@ In summary, the YAML file is the configuration file that defines the structure a
 A workflow is the execution of those instructions in response to specific events, such as code pushes, pull requests, or other repository-related activities. Multiple workflows can be defined in separate YAML files within a GitHub repository, each serving different purposes and triggered by different events.
 
 ## References:
-https://docs.github.com/en/actions/quickstart#introduction
-https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions
-https://www.driftingruby.com/episodes/github-actions
+* https://docs.github.com/en/actions/quickstart#introduction
+* https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions
+* https://www.driftingruby.com/episodes/github-actions
