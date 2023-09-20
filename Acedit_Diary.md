@@ -1,9 +1,24 @@
-### DAY 3:
+## DAY 3:
 20th September 2023
-...
+
+### Morning Standup:
+In the morning standup meeting, we achieved the following:
+* Michaela completed her wiki page regarding the CI/CD spike. After conducting thorough research, she concluded that GitHub Actions is the most suitable choice for us. This is due to its integration with our existing GitHub repository and its user-friendly nature. We discussed the triggering and deployment processes associated with it.
+* Nayan shared insights from her investigation into Devise and the sign-up page. She created additional tickets to break down the user sign-up process for more efficient development.
+* Jenny provided updates on her AceBook ticket on Render, detailing the necessary configurations to ensure it runs smoothly on Render.
+* We collectively reviewed our Trello board and added new tickets related to the CI/CD deployment, user sign up and Render. Furthermore, we reassigned and reviewed existing tickets.
+
+### Afternoon Check-In:
+During the afternoon check-in, the following key activities took place:
+
+* Nayan and Jenny completed the Render tickets, ensuring the website's functionality without relying on localhost.
+* Michaela and demonstrated GitHub Actions CI process to the team. They tested it with a pull request. Additionally, this demonstration also showcased the utilisation of SimpleCov for code coverage analysis.
+* We held our retro session, where we discussed our progress, identified areas for improvement, and set goals, our miro board can be found in the retro section of the Wiki.
+* We further refined our ticket breakdown and introduced new ones to ensure a streamlined development process.
+* To enhance our project's clarity, we created a workflow diagram outlining the website's entire process. This visual aid will serve as a valuable reference for the team moving forward.
 
 
-### DAY 2:
+## DAY 2:
 19th September 2023
 We had already agreed on story points for the tickets so we assigned tickets to each team member. The majority of the tickets we assigned were spikes so we can learn more about the project scope and tools, and outline future tickets. 
 
@@ -11,7 +26,7 @@ We then looked through the code together and looked at the functionality of the 
 
 We had an afternoon check-in where we discussed our progress in the spikes which allowed us to note integration points between the areas we are researching. This enabled us to consider how the tools we are researching will interface and gave future direction for our spikes. For example, how the code checking method of using an automated server like Jenkins will integrate with deployment. We came away from this meeting with an understanding of what each member is researching and how each pieces fits together. 
 
-### DAY 1:
+## DAY 1:
 18th September 2023
 
 During our first day we tried to collectively recall the first team project we had completed with our respective teams (i.e Makers B'n'B). 
