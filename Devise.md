@@ -1,8 +1,18 @@
-# What is Devise: 
+## Table of Contents
+
+- [What is Devise](#what-is-devise)
+- [Features](#features)
+- [Installation](#installation)
+- [Generate basic registration and login page](#generate-basic-registration-and-login-page)
+- [License](#license)
+- [Usage](#usage)
+
+
+## What is Devise: 
 Devise is a popular Ruby on Rails gem for handling user authentication and user management. It provides a set of ready-to-use components and helpers for common authentication and authorization tasks.
 For instance, in the context of our project, we are using Devise to facilitate user registration and login procedures. Furthermore, we can leverage Devise to define and manage user access to various resources within the application.
 
-## Installation + Set up 
+## Installation
 Prerequisite: assuming you have a Ruby on Rails application.
 
 1. Add this to the GemFile 
@@ -69,7 +79,7 @@ Prerequisite: assuming you have a Ruby on Rails application.
             flash[:alert] = "Invalid email or password."
       </details>
 
-## How others can use once Devise has been installed and set up
+## Usage
 1. Run bundle
 
     ` bundle install`
@@ -80,3 +90,10 @@ Prerequisite: assuming you have a Ruby on Rails application.
 
 
     `rails db:migrate`
+
+## Generate basic registration and login page 
+https://mtm.dev/add-fields-devise-registration
+
+https://dev.to/kevinluo201/how-to-setup-very-basic-devise-in-rails-7-55ia
+
+https://stackoverflow.com/questions/42572124/adding-custom-parameters-to-devise-registration-unpermitted-parameters
