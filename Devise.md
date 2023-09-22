@@ -9,6 +9,7 @@
   - [Customizing Sign-Up Page Validation](#customizing-sign-up-page-validation)
   - [Customizing Root Paths for Authorized and Unauthorized Users](https://github.com/nayan0499/acebook-Acedit/wiki/Devise/_edit#customizing-root-paths-for-authorized-and-unauthorized-users)
 [Restricting Access to resources for Unauthorized Users](https://github.com/nayan0499/acebook-Acedit/wiki/Devise/_edit#restricting-access-to-resources-for-unauthorized-users)
+  - [Error handling at the frontend](https://github.com/nayan0499/acebook-Acedit/wiki/Devise/_edit#error-handling-at-the-frontend)
 - [Usage](#usage)
 - [Resources](#resources)
 
