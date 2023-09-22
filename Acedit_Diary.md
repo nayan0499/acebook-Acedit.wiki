@@ -3,21 +3,20 @@
 
 ### Morning standup 
 
-We started the day by reassigning tasks to ensure that we are working on different tasks from the previous day, promoting a well-rounded development approach.
+* We started the day by reassigning tasks to ensure that we are working on different tasks from the previous day, promoting a well-rounded development approach.
 
-Nayan and Anisha are focused on getting the sign-up and sign-in pages up and running. We discussed the challenges we faced and agreed to work on resolving these issues throughout the afternoon.
+* Nayan and Anisha are focused on getting the sign-up and sign-in pages up and running. We discussed the challenges we faced and agreed to work on resolving these issues throughout the afternoon.
 
-Michaela and Jenny are working with Bootstrap, and we have successfully incorporated it into the project. We are making sure that Bootstrap integrates seamlessly with the project. Additionally, we discussed deployment on Render and decided to research further on how to effectively use Bootstrap for our tasks.
+* Michaela and Jenny are working with Bootstrap, and we have successfully incorporated it into the project. We are making sure that Bootstrap integrates seamlessly with the project. Additionally, we discussed deployment on Render and decided to research further on how to effectively use Bootstrap for our tasks.
 
-We had a discussion about frontend colors and ultimately decided on using a dark mode colour scheme.
+* We had a discussion about frontend colors and ultimately decided on using a dark mode colour scheme.
 
 ### Afternoon check-in 
 
-The mid-day meeting began with a discussion of what each group had accomplished during the morning.
 
-Nayan and Anisha provided an update on our work with the sign-up page. We also discussed the challenges we encountered and decided to focus on resolving those issues in the afternoon.
+* Nayan and Anisha provided an update on our work with the sign-up page. We also discussed the challenges we encountered and decided to focus on resolving those issues in the afternoon.
 
-Michaela and Jenny reported that we had successfully incorporated Bootstrap into the project and are now looking into how to use it effectively. We discussed our experiences with deploying on Render and shared our research findings.
+* Michaela and Jenny reported that we had successfully incorporated Bootstrap into the project and are now looking into how to use it effectively. We discussed our experiences with deploying on Render and shared our research findings.
 
 ## DAY 3:
 20th September 2023
