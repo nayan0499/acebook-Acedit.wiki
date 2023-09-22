@@ -1,7 +1,6 @@
 ## Table of Contents
 
 - [What is Devise](#what-is-devise)
-- [Features](#features)
 - [Installation](#installation)
 - [Generate basic registration and login page](#generate-basic-registration-and-login-page)
 - [Customizing Devise for Our Project](#customizing-devise-for-our-project)
