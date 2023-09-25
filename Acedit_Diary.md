@@ -1,3 +1,9 @@
+## Day 5: 
+
+Pair-work continued to complete the remaining tickets in the sprint. Michaela and Jenny decided to change approach from Bootstrap to html and css after it proved to be too steep a learning curve for the small amount of front-end work required in this project which all team members wanted a chance to try. This lead to a successful page template that can be implemented. Nayan and Ani resolved issues from the previous day to have a functioning user system ready for use. 
+
+We had an end-of-sprint retro to discuss how we had done and had a constructive discussion with lots of useful points of development in future sprints.
+
 ## Day 4: 
 21st September 2023
 
