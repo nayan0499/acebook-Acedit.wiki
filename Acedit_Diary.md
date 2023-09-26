@@ -1,11 +1,54 @@
+## Day 6: 
+Monday 22nd September 2023
+
+
+### Morning standup 
+
+>  We started the day discussing and allocating the trello board tickets/tasks ensuring that:
+> >  we are working individually on tasks that do not depend on each-other completion, and  
+> > prioritising them in case they are prerequisite to other tickets/tasks.
+
+We all were assigned two tickets each mainly to refine our frond end appearance/design and make sure they are integrated to the app's behaviour and function as expected.
+In particular:
+> * Ani, was focused on two tickets:
+> > "Frontend sign in", tasked to modify new.html in sessions folder; and
+> > create  'delete' and 'modify' buttons where 'Users' could access and modify their own posts.
+
+> * Jenny was focused on two tickets:
+> > 'Frontend homepage', tasked to modify the homepage's Controller + View + Route.
+> > 'Posts show the date they were posted', tasked to make sure the date and time show on each post-box (adding date to model and database).
+
+> * Nayan was focused on two tickets:
+> > 'Frontend /posts/new page', tasked to modify the posts' new page according to the app's diagram design/design;
+> > 'Frontend /username page', tasked to modify the username page respecting the app's diagram/design.
+
+> * Michaela was focused on two tickets:
+> > 'Posts show who created the post', tasked to add user_id to the posts database and model;
+> > 'Frontend sign up', tasked to modify the sign up page respecting the app's diagram/design.
+
+We discussed the how the MVC components work together and created a diagram to visualise the communication between them and solidify our understanding.
+Before splitting up to work individually, we agreed to meet for a catch up at 15:00.
+
+### Afternoon check-in 
+We discussed what worked and didn't work and how we were proceeding on solving them.
+.
+.
+.
+
+NB: 
+> > When one of us finished would reach out to the rest of the team to offer help if needed. 
+> > When we encountered issues of non-compliance or error that we couldn't understand we would reach out for the teams advise. 
+> > Brainstorming sessions are energising, help deep understanding and are fun.
+
 ## Day 5: 
+Friday 22nd September 2023
 
 Pair-work continued to complete the remaining tickets in the sprint. Michaela and Jenny decided to change approach from Bootstrap to html and css after it proved to be too steep a learning curve for the small amount of front-end work required in this project which all team members wanted a chance to try. This lead to a successful page template that can be implemented. Nayan and Ani resolved issues from the previous day to have a functioning user system ready for use. 
 
 We had an end-of-sprint retro to discuss how we had done and had a constructive discussion with lots of useful points of development in future sprints.
 
 ## Day 4: 
-21st September 2023
+Thursday 21st September 2023
 
 ### Morning standup 
 
@@ -25,7 +68,7 @@ We had an end-of-sprint retro to discuss how we had done and had a constructive 
 * Michaela and Jenny reported that we had successfully incorporated Bootstrap into the project and are now looking into how to use it effectively. We discussed our experiences with deploying on Render and shared our research findings.
 
 ## DAY 3:
-20th September 2023
+Wednesday 20th September 2023
 
 ### Morning Standup:
 In the morning standup meeting, we achieved the following:
@@ -45,7 +88,8 @@ During the afternoon check-in, the following key activities took place:
 
 
 ## DAY 2:
-19th September 2023
+Tuesday 19th September 2023
+
 We had already agreed on story points for the tickets so we assigned tickets to each team member. The majority of the tickets we assigned were spikes so we can learn more about the project scope and tools, and outline future tickets. 
 
 We then looked through the code together and looked at the functionality of the server locally to ensure we are on the same page about the existing code. We talked further about how we want to arrange our sprints and check-ins. We agreed on morning stand-ups with afternoon check-ins where completed spike information can be communicated to the whole team and blockers can be noted. We then separated to begin our spikes.
@@ -53,7 +97,7 @@ We then looked through the code together and looked at the functionality of the 
 We had an afternoon check-in where we discussed our progress in the spikes which allowed us to note integration points between the areas we are researching. This enabled us to consider how the tools we are researching will interface and gave future direction for our spikes. For example, how the code checking method of using an automated server like Jenkins will integrate with deployment. We came away from this meeting with an understanding of what each member is researching and how each pieces fits together. 
 
 ## DAY 1:
-18th September 2023
+Monday 18th September 2023
 
 During our first day we tried to collectively recall the first team project we had completed with our respective teams (i.e Makers B'n'B). 
 
