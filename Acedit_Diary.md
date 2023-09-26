@@ -36,7 +36,7 @@ We discussed what worked and didn't work and how we were proceeding on solving t
 .
 
 NB: 
-> > When one of us finished would reach out to the rest of the team to offer help if needed. 
+> > When one of us finished would reach out to the rest of the team to offer help if needed.
 > > When we encountered issues of non-compliance or error that we couldn't understand we would reach out for the teams advise. 
 > > Brainstorming sessions are energising, help deep understanding and are fun.
 
