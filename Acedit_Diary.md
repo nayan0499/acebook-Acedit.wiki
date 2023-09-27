@@ -1,6 +1,21 @@
 ## Day 6: 
-Monday 22nd September 2023
+Monday 26th September 2023
 
+### Morning Standup:
+* Reviewed our accomplishments from the previous afternoon.
+* Conducted a review of the Trello board, updating the status of tickets.
+* Went through pull requests and merge requests, with a particular focus on the view --> posts --> index.html.erb.
+
+### Afternoon Check in:
+* Assessed our progress and the overall appearance of the website on Render.
+* Recognised the necessity of clearing the Render database before deployment, a task handled by Nayan.
+> Claire Meeting Recap:
+* Engaged in a discussion with Claire, leading to the consensus that we should create a visual representation of the MVC model tailored to our project on Rails.
+* This visual representation will serve as a guide for tracking how requests flow through the model.
+
+
+## Day 6: 
+Monday 25th September 2023
 
 ### Morning standup 
 
