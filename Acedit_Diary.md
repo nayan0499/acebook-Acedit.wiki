@@ -1,4 +1,4 @@
-## Day 6: 
+## Day 7: 
 Monday 26th September 2023
 
 ### Morning Standup:
