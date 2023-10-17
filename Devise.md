@@ -122,11 +122,11 @@ Our sign up page needed a username field so we needed to first modify our User m
 
 2. Apply changes to the database 
 
-`db:migrate`
+`rails db:migrate`
 
 3. Modify the controller
 
-* We added a new controller at _app/controllers/registrations_controller.rb_ to override the sign_up_params method 
+* We manually created a new controller file at '_app/controllers/registrations_controller.rb_' to override the sign_up_params method 
 
 ```ruby
 class RegistrationsController < Devise::RegistrationsController
@@ -182,7 +182,7 @@ end
 
 ### Customizing Devise Routes
 
-We changed our signup page from 'users/sign_up' -> '/sign_up' and login page from 'users/sign_in' -> '/sign_in' 
+I the 'config/routes.rb' we changed our signup page from 'users/sign_up' -> '/sign_up' and login page from 'users/sign_in' -> '/sign_in' 
 
 ```ruby 
 
